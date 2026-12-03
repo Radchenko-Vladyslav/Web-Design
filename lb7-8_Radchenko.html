@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ua">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="lb7-8_Radchenko.css">
+    <title>Тортики і тістечка</title>
+</head>
+<body>
+    <header><h1>Тортики <span>&amp;</span> Тістечка</h1></header>
+    <main class="container">
+        <nav>
+            <ul>
+                <li><label for="f-pie">Пиріг</label></li>
+                <li><label for="f-pastry">Тістечко</label></li>
+                <li><label for="f-roll">Рулет</label></li>
+                <li><label for="f-cake">Торт</label></li>
+                <li><label for="f-cheesecake">Сирник</label></li>
+                <li><label for="f-all">Скинути фільтр</label></li>
+            </ul>
+        </nav>
+
+        <input type="radio" name="filter" id="f-all" class="filter-input" checked>
+        <input type="radio" name="filter" id="f-pie" class="filter-input">
+        <input type="radio" name="filter" id="f-pastry" class="filter-input">
+        <input type="radio" name="filter" id="f-roll" class="filter-input">
+        <input type="radio" name="filter" id="f-cake" class="filter-input">
+        <input type="radio" name="filter" id="f-cheesecake" class="filter-input">
+
+        <div class="card-container">
+            <div class="card" data-type="cake">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj69-6h_QZuUfzdDLSMdGzlQDa7gTEi2H-LEXxKfSx83xCX6Ib-JS-JRJY&s=10" alt="Торт">
+                <div class="card-info">
+                    <p>Торт: <strong>Класний</strong></p>
+                </div>
+                <p class="card-kcal">Калорії у порції 723 кКал</p>
+            </div>
+            
+            <div class="card" data-type="pastry">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0BGhi_ju8nzM6XE5wM1FrHNX11ifqXcweyDviQBlawfOFQ-B41C2on8w&s=10" alt="Тістечко">
+                <div class="card-info">
+                    <p>Тістечко: <strong>Смачне</strong></p>
+                </div>
+                <p class="card-kcal">Калорії у порції 534 кКал</p>
+            </div>
+            
+            <div class="card" data-type="pie">
+                <img src="https://img.tsn.ua/cached/880/tsn-7fb3ba3a1c366fde98f9c353dffa928f/thumbs/1200x630/4a/e3/ae1d4280fdff5e4ab904c0a81378e34a.jpeg" alt="Пиріг">
+                <div class="card-info">
+                    <p>Пиріг: <strong>Бомбезний</strong></p>
+                </div>
+                 <p class="card-kcal">Калорії у порції 295 кКал</p>
+            </div>
+            
+            <div class="card" data-type="roll">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF3bEierS0CiICi86jNE3MROt2nZ5wvmVTP7crK-GzfqeAPkZm9cHDKJt0&s=10" alt="Рулет">
+                <div class="card-info">
+                    <p>Рулет: <strong>Домашній</strong></p>
+                </div>
+                 <p class="card-kcal">Калорії у порції 754 кКал</p>
+            </div>
+            
+            <div class="card" data-type="cheesecake">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIh_vgip5c2hx6se_A4LaRCJCNRzP8_orUa72cet7x5Q&s=10" alt="Сирник">
+                <div class="card-info">
+                    <p>Сирник: <strong>Ранковий</strong></p>
+                </div>
+                <p class="card-kcal">Калорії у порції 922 кКал</p>
+            </div>
+            
+            <div class="card" data-type="cake">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqMUc33BkoNnNJoQ5C5CylCVbkRMw8KRBMsBcq-f6nP6SC4-Cal0WAiVdx&s=10" alt="Торт">
+                <div class="card-info">
+                    <p>Торт: <strong>Мега-смачний</strong></p>
+                </div>
+                 <p class="card-kcal">Калорії у порції 333 кКал</p>
+            </div>
+            
+            <div class="card" data-type="cake">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVQdSB4MoHshbRz0AXSglMHqYvjiFvJ_n1XupfYrR6qQ&s=10" alt="Торт">
+                <div class="card-info">
+                    <p>Торт: <strong>Ненаполеон</strong></p>
+                </div>
+                <p class="card-kcal">Калорії у порції 627 кКал</p>
+            </div>
+            
+            <div class="card" data-type="pastry">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp7x6gDiH48VnEqaBEUv0YICc8Ovp4buWhV8vT1XRE3g&s=10" alt="Тістечко">
+                <div class="card-info">
+                    <p>Тістечко: <strong>Завтрішнє</strong></p>
+                </div>
+                 <p class="card-kcal">Калорії у порції 173 кКал</p>
+            </div>
+            
+            <div class="card" data-type="roll">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXAcxjKKOsiMXV9PWY5BH6VJTb-rwEVm90g_0TAWuMFQ&s=10" alt="Рулет">
+                <div class="card-info">
+                    <p>Рулет: <strong>Рулетний</strong></p>
+                </div>
+                <p class="card-kcal">Калорії у порції 294 кКал</p>
+            </div>
+        </div>
+    </main>
+        <footer>
+            <address>
+                <p>Контакти:</p> 
+                <p>&#9993;<a href="mailto:tortik@smakota.ua">tortik@smakota.ua</a></p>
+            </address>
+            <p>&copy;  2026 Smachno</p>
+        </footer>
+</body>
+</html>
